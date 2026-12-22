@@ -47,3 +47,11 @@ function searchCommands() {
     }
   }
 }
+
+
+// Show only the command boxes for the chosen Minecraft version
+function showVersion(version) {
+  document.querySelectorAll('textarea[data-version]').forEach(function (box) {
+    box.style.display = box.dataset.version === version ? '' : 'none';
+  });
+}
